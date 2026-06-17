@@ -2,9 +2,6 @@
 
 A pixel-perfect **frontend clone** of a modern real estate website homepage, built with **React.js**, **Vite**, and **Tailwind CSS**. Focused on replicating professional UI/UX layout and design patterns used in real-world property listing platforms.
 
-## 🔗 Live Demo
-
-👉 [real-state-wheat-two.vercel.app](https://real-state-wheat-two.vercel.app)
 
 ## ✨ Features
 
@@ -69,6 +66,4 @@ npm run build
 ```
 
 
-## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
